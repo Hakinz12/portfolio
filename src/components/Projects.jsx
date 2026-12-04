@@ -60,7 +60,7 @@ export default function Projects() {
               aria-label={`Open details for ${p.title}`}
             >
               <div className="pcard-visual">
-                <span className={`visual-word ${p.word.length >= 7 ? 'long' : ''}`}>{p.word}</span>
+                <img className="project-cover" src={p.cover} alt="" loading="lazy" />
                 <span className="pcard-no">{String(i + 1).padStart(2, '0')}</span>
                 <span className={`pcard-cat ${p.category}`}>
                   {p.groups.map((group) => projectGroups.find((item) => item.id === group)?.label || group).join(' · ')}

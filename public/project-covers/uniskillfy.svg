@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="70" x2="1120" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#171b13"/><stop offset="1" stop-color="#0b1009"/></linearGradient>
+    <linearGradient id="lime" x1="318" y1="170" x2="864" y2="509" gradientUnits="userSpaceOnUse"><stop stop-color="#d6ff72"/><stop offset="1" stop-color="#79d98a"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <path d="M0 521c189-132 309-169 458-151 139 17 264 114 404 104 119-8 230-80 338-154v355H0V521Z" fill="#29381e" opacity=".5"/>
+  <rect x="179" y="157" width="346" height="336" rx="24" fill="#141b12" stroke="#91be58" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="675" y="183" width="346" height="310" rx="24" fill="#141b12" stroke="#91be58" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="352" cy="266" r="47" fill="#304524"/>
+  <circle cx="848" cy="266" r="47" fill="#304524"/>
+  <path d="M323 274c0-20 13-34 29-34s29 14 29 34v12h-58v-12ZM819 274c0-20 13-34 29-34s29 14 29 34v12h-58v-12Z" fill="url(#lime)"/>
+  <path d="M269 383h166M269 413h111M766 383h166M766 413h111" stroke="#d8e6c6" stroke-opacity=".5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M525 318h150m-37-37 38 37-38 37" stroke="url(#lime)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="277" y="448" width="150" height="16" rx="8" fill="#c6ff62"/>
+  <rect x="773" y="448" width="150" height="16" rx="8" fill="#c6ff62"/>
+  <circle cx="600" cy="318" r="29" fill="#222e19" stroke="#c6ff62" stroke-width="2"/>
+  <path d="m588 318 9 9 17-20" stroke="#c6ff62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

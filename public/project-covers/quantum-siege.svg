@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="105" y1="49" x2="1077" y2="618" gradientUnits="userSpaceOnUse"><stop stop-color="#111a35"/><stop offset="1" stop-color="#070b18"/></linearGradient>
+    <linearGradient id="ring" x1="300" y1="190" x2="854" y2="510" gradientUnits="userSpaceOnUse"><stop stop-color="#7fe0ff"/><stop offset="1" stop-color="#a07bff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <circle cx="608" cy="338" r="233" fill="#6078ff" opacity=".1" filter="url(#glow)"/>
+  <circle cx="608" cy="338" r="218" stroke="url(#ring)" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="608" cy="338" r="167" stroke="url(#ring)" stroke-width="5" stroke-dasharray="14 14"/>
+  <circle cx="608" cy="338" r="112" stroke="#7fe0ff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="m608 283 50 86-50-19-50 19 50-86Z" fill="#c3f6ff" stroke="#7fe0ff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m608 350 22 38-22-9-22 9 22-38Z" fill="#7fe0ff"/>
+  <circle cx="408" cy="285" r="17" fill="#ff9d8f"/><circle cx="789" cy="253" r="12" fill="#ff9d8f"/>
+  <circle cx="770" cy="430" r="21" fill="#a07bff"/><circle cx="451" cy="438" r="11" fill="#a07bff"/>
+  <path d="m408 254 9 22 22 9-22 9-9 22-9-22-22-9 22-9 9-22Zm382-26 7 15 15 6-15 6-7 15-6-15-15-6 15-6 6-15Z" fill="#d8e8ff" opacity=".8"/>
+  <path d="M139 547h922" stroke="#7fe0ff" stroke-opacity=".16" stroke-width="2"/>
+</svg>

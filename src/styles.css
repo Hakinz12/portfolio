@@ -119,12 +119,10 @@ section[id]{scroll-margin-top:var(--nav-h)}
 .pcard.span-2{grid-column:span 2}
 .pcard:hover{transform:translateY(-6px);border-color:var(--c)}
 .pcard:focus-visible{outline-offset:-2px}
-.pcard-visual{position:relative;height:200px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 75% 15%,var(--tint),transparent 62%),var(--bg2);border-bottom:1px solid var(--line)}
+.pcard-visual{position:relative;height:200px;overflow:hidden;background:radial-gradient(circle at 75% 15%,var(--tint),transparent 62%),var(--bg2);border-bottom:1px solid var(--line)}
 .pcard.span-2 .pcard-visual{height:240px}
+.project-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pcard-visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;opacity:.35}
-.visual-word{position:relative;font-size:clamp(40px,6vw,76px);font-weight:800;letter-spacing:-.09em;transform:rotate(-7deg);color:var(--c);text-shadow:0 15px 40px #0008;transition:transform .35s}
-.pcard:not(.span-2) .visual-word.long{font-size:clamp(34px,4.3vw,56px)}
-.pcard:hover .visual-word{transform:rotate(-3deg) scale(1.05)}
 .pcard-no{position:absolute;left:16px;top:14px;font:10px var(--mono);color:var(--dim)}
 .pcard-cat{position:absolute;right:16px;top:12px;font:9px var(--mono);letter-spacing:1px;padding:4px 7px;border:1px solid var(--line2);color:var(--muted)}
 .pcard-cat.dev{color:var(--lime);border-color:rgba(198,255,98,.4)}
@@ -149,8 +147,7 @@ section[id]{scroll-margin-top:var(--nav-h)}
 .modal{position:relative;width:min(780px,100%);background:var(--panel);border:1px solid var(--line2);border-top:3px solid var(--c);animation:pop .25s ease;max-height:calc(100vh - 40px);overflow:auto}
 .modal-close{position:absolute;right:14px;top:14px;z-index:2;width:38px;height:38px;border:1px solid var(--line2);background:var(--bg);display:grid;place-items:center;font-size:13px}
 .modal-close:hover{border-color:var(--lime);color:var(--lime)}
-.modal-visual{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 75% 15%,var(--tint),transparent 62%),var(--bg2);border-bottom:1px solid var(--line);overflow:hidden}
-.modal-visual .visual-word{font-size:clamp(44px,9vw,92px)}
+.modal-visual{position:relative;height:170px;background:radial-gradient(circle at 75% 15%,var(--tint),transparent 62%),var(--bg2);border-bottom:1px solid var(--line);overflow:hidden}
 .modal-body{padding:28px 30px 32px}
 .modal-meta{display:flex;gap:8px;margin-bottom:16px}
 .pill{font:9.5px var(--mono);letter-spacing:1px;padding:5px 9px;border:1px solid var(--line2);color:var(--muted);border-radius:99px}

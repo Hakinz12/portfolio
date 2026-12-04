@@ -59,7 +59,7 @@ export default function ProjectModal({ project, onClose }) {
           ✕
         </button>
         <div className="modal-visual">
-          <span className="visual-word">{project.word}</span>
+          <img className="project-cover" src={project.cover} alt="" />
         </div>
         <div className="modal-body">
           <div className="modal-meta">
