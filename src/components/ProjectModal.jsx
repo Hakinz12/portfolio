@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { projectGroups } from '../data/content.js';
 import { scrollToId } from '../utils.js';
 
 export default function ProjectModal({ project, onClose }) {
@@ -62,7 +63,7 @@ export default function ProjectModal({ project, onClose }) {
         </div>
         <div className="modal-body">
           <div className="modal-meta">
-            <span className="pill">{project.category === 'dev' ? 'DEVELOPMENT' : 'CREATIVE'}</span>
+            <span className="pill">{project.category === 'dev' ? 'DEVS' : 'CREATIVE'}</span>
             {project.status && <span className="pill live">{project.status}</span>}
           </div>
           <h3 id="modal-title">{project.title || project.word}</h3>
@@ -80,6 +81,13 @@ export default function ProjectModal({ project, onClose }) {
           <div className="chips">
             {project.tags.map((t) => (
               <span key={t}>{t}</span>
+            ))}
+          </div>
+
+          <h4>CATEGORIES</h4>
+          <div className="chips">
+            {project.groups.map((group) => (
+              <span key={group}>{projectGroups.find((item) => item.id === group)?.label || group}</span>
             ))}
           </div>
 

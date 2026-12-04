@@ -186,17 +186,6 @@ section[id]{scroll-margin-top:var(--nav-h)}
 .skill-block h3{font:11px var(--mono);letter-spacing:2px;color:var(--text);margin-bottom:22px;display:flex;gap:12px;align-items:center}
 .skill-block h3 span{color:var(--lime)}
 
-/* ---------- journey ---------- */
-.timeline{position:relative;border-left:1px solid var(--line2);margin-left:6px}
-.tl-item{position:relative;display:grid;grid-template-columns:110px 1fr;gap:20px;padding:0 0 44px 34px}
-.tl-item:last-child{padding-bottom:0}
-.tl-item:before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;background:var(--bg);border:1px solid var(--lime);transform:rotate(45deg)}
-.tl-item:first-child:before{background:var(--lime)}
-.tl-when{font:11px var(--mono);color:var(--lime);letter-spacing:1.5px;padding-top:4px}
-.tl-main h3{font-size:22px;letter-spacing:-1px;font-weight:800}
-.tl-org{font:11px var(--mono);color:var(--dim);margin:6px 0 10px}
-.tl-main p{color:var(--muted);font-size:14px;line-height:1.8;max-width:620px}
-
 /* ---------- services ---------- */
 .services{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .service-list{border-top:1px solid var(--line)}
@@ -351,7 +340,6 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:#777480;font:10px v
   .service{grid-template-columns:36px 1fr 24px;gap:12px}
   .service p{grid-column:2;grid-row:2}
   .service .arr{grid-column:3;grid-row:1}
-  .tl-item{grid-template-columns:1fr;gap:6px;padding-left:26px}
 }
 @media(max-width:640px){
   .wrap{width:min(100% - 32px,1180px)}

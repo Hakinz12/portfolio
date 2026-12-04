@@ -50,7 +50,7 @@ export default function About() {
             tools along the way.
           </p>
           <p>
-            Good work should do more than fill a timeline. It should give people a reason to stop, feel
+            Good work should do more than look polished. It should give people a reason to stop, feel
             something and join in.
           </p>
           <div className="principles">

@@ -37,16 +37,23 @@ export const tickerItems = [
   'CREATIVE STRATEGY',
 ];
 
-// category: 'creative' | 'dev'
+// category: 'creative' | 'dev'; groups adds overlapping project themes for filtering.
 // theme: purple | lime | coral | cyan | gold
 // links: optional [{ label, href }]. Add live demo / GitHub / X thread links here.
 // NOTE: the case-study text below is drafted from each project's focus. Edit it to match your real work.
+export const projectGroups = [
+  { id: 'devs', label: 'DEVS' },
+  { id: 'games', label: 'GAMES' },
+  { id: 'ai-automation', label: 'AI AUTOMATION' },
+];
+
 export const projects = [
   {
     id: 'orhex',
     title: 'Orhex-OS',
     word: 'ORHEX',
     category: 'dev',
+    groups: ['devs'],
     kind: 'HACKATHON · WALRUS PROJECT',
     theme: 'cyan',
     status: 'COMPLETED',
@@ -68,6 +75,7 @@ export const projects = [
     title: 'Uniskill',
     word: 'UNISKILL',
     category: 'dev',
+    groups: ['devs'],
     kind: 'STUDENT MARKETPLACE · SKILL EXCHANGE',
     theme: 'lime',
     status: 'COMPLETED',
@@ -89,6 +97,7 @@ export const projects = [
     title: 'Trade AI',
     word: 'TRADEAI',
     category: 'dev',
+    groups: ['devs', 'ai-automation'],
     kind: 'SOLANA · AUTO-TRADING AGENT',
     theme: 'coral',
     status: 'IN PROGRESS',
@@ -109,6 +118,7 @@ export const projects = [
     title: 'AI Bot',
     word: 'AI BOT',
     category: 'dev',
+    groups: ['devs', 'ai-automation'],
     kind: 'PYTHON · TELEGRAM AI TOOL',
     theme: 'purple',
     status: 'COMPLETED',
@@ -129,6 +139,7 @@ export const projects = [
     title: 'Postcheck',
     word: 'POSTCHECK',
     category: 'dev',
+    groups: ['devs', 'ai-automation'],
     kind: 'AI TOOL · POST RISK SCANNER',
     theme: 'cyan',
     status: 'COMPLETED',
@@ -143,6 +154,69 @@ export const projects = [
     tags: ['React', 'Node', 'Express', 'Gemini API'],
     links: [
       { label: 'GitHub', href: 'https://github.com/Hakinz12/Postcheck' },
+    ],
+  },
+  {
+    id: 'quantum-siege',
+    title: 'Quantum Siege',
+    word: 'Q-SIEGE',
+    category: 'dev',
+    groups: ['devs', 'games'],
+    kind: 'QORECHAIN · POST-QUANTUM GAME',
+    theme: 'gold',
+    status: 'TESTNET',
+    summary:
+      'A survival game where players defend against a quantum threat, with optional score uploads and hybrid-signature verification on QoreChain Diana testnet.',
+    highlights: [
+      'Deterministic game simulation with a daily challenge',
+      'Optional score submission through the QoreX wallet',
+      'Reads submitted score proofs back from the testnet',
+    ],
+    tags: ['TypeScript', 'QoreChain', 'Game development'],
+    links: [
+      { label: 'GitHub', href: 'https://github.com/Hakinz12/quantum-siege' },
+    ],
+  },
+  {
+    id: 'pilotstudio',
+    title: 'PilotStudio',
+    word: 'PILOT',
+    category: 'dev',
+    groups: ['devs', 'ai-automation'],
+    kind: 'AI-ASSISTED · GNO.LAND APP BUILDER',
+    theme: 'purple',
+    status: 'IN PROGRESS',
+    summary:
+      'An AI-assisted development environment for Gno.land apps, combining natural-language editing, a visual architecture canvas and a code editor around one shared blueprint.',
+    highlights: [
+      'Three editing workflows built around one application blueprint',
+      'AI suggests validated blueprint changes',
+      'Work in progress for the Gnome Tavern hackathon',
+    ],
+    tags: ['TypeScript', 'Gno.land', 'AI'],
+    links: [
+      { label: 'GitHub', href: 'https://github.com/Hakinz12/pilotstudio' },
+    ],
+  },
+  {
+    id: 'marketmind',
+    title: 'MarketMind',
+    word: 'MARKET',
+    category: 'dev',
+    groups: ['devs'],
+    kind: 'SOLANA DEVNET · FOOTBALL MARKETS',
+    theme: 'lime',
+    status: 'PROTOTYPE',
+    summary:
+      'A command-line prototype for creating evidence-based football market dossiers and anchoring their hashes to Solana devnet. It is not yet a web app or verified on live devnet.',
+    highlights: [
+      'Builds a match dossier with evidence on both sides',
+      'Creates a market through the PREDICT pm-AMM',
+      'Anchors a dossier hash for later verification',
+    ],
+    tags: ['TypeScript', 'Solana', 'Prediction markets'],
+    links: [
+      { label: 'GitHub', href: 'https://github.com/Hakinz12/marketmind' },
     ],
   },
 ];
